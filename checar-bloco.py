@@ -9,6 +9,7 @@ auto decide pelo começo do bloco: "( set +H" = servidor (bash); '[ "$(hostname)
 "#!" = script rodado como arquivo (bash ou zsh pelo shebang: sem cabeçalho, sem "( … )" e com read liberado,
 porque a entrada é o terminal, não a colagem).
 Conteúdo de heredoc com aspas e comentários não é conferido (exceto onde o padrão diz o contrário).
+Espelho público (para o Claude do chat baixar inteiro): repositório homeserver-ferramentas, atualizado pelo post-receive.
 
 Padrão novo: escrever uma função que recebe o Bloco e devolve [(linha, detalhe)], acrescentar um
 Padrao(...) em PADROES com nome, motivo, origem e onde vale (servidor, pc, script-bash, script-zsh), e pôr um exemplo bom e um ruim em
